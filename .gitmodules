@@ -1,0 +1,3 @@
+[submodule "tocosat-rp2040-drivers"]
+	path = tocosat-rp2040-drivers
+	url = https://github.com/Harveyn4444/tocosat-rp2040-drivers.git
