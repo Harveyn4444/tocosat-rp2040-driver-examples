@@ -1,3 +1,6 @@
 [submodule "tocosat-rp2040-drivers"]
 	path = tocosat-rp2040-drivers
 	url = https://github.com/Harveyn4444/tocosat-rp2040-drivers.git
+[submodule "pico-c-project-template"]
+	path = pico-c-project-template
+	url = https://github.com/Harveyn4444/pico-c-project-template.git
