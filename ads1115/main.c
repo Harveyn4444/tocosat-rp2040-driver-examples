@@ -49,13 +49,12 @@ int main(){
                 input = 0;
                 break;
         }
-        input++;
-        if(input >= 3){
+		printf("Input: %d Raw: %d  Voltage: %.4f V\n", input,  raw, volts);
+        if(input < 3){
+            input++;
+        } else {
             input = 0;
         }
-
-		printf("Raw: %d  Voltage: %.4f V\n", raw, volts);
-
         sleep_ms(1000);
     }
     return 0;

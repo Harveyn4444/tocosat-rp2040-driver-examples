@@ -52,6 +52,9 @@ int16_t ads1115_read(i2c_inst_t *i2c_inst , uint8_t device_address, ADS_INPUT me
     uint8_t reg = REG_CONVERSION;
     i2c_write_blocking(i2c_inst, device_address, &reg, 1, false);
 
+    // Temporary Delay
+    sleep_ms(20);
+    
     i2c_read_blocking(i2c_inst, device_address, buffer, 2, false);
     int16_t raw_value = (int16_t)((buffer[0] << 8) | buffer[1]);
 
